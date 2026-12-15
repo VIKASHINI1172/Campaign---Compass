@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+dataset/
+*.zip
+code/traces/
+code_backup/
+output.csv
+output.csv.bak
+output_backup.csv
+*.log
+*-log.txt
+sample_*.csv
+sample_*.jsonl

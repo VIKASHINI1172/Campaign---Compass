@@ -1,0 +1,279 @@
+{
+  "model": "GPT-6 visual review of supplied stills and FFmpeg frames",
+  "version": 1,
+  "by_sha256": {
+    "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23": [
+      {
+        "tag": "order ahead",
+        "detail": "Phone in hand under “Order ahead in the app”.",
+        "ms": 3432
+      },
+      {
+        "tag": "selector",
+        "detail": "“Pick the time that works for you” above the expanded pickup-time choices.",
+        "ms": 5500
+      },
+      {
+        "tag": "intro",
+        "detail": "A person holds out a drink beneath “Coffee break?”",
+        "ms": 800
+      }
+    ],
+    "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da": [
+      {
+        "tag": "cast",
+        "detail": "“Samsung presents” overlays a seated group.",
+        "ms": 416
+      },
+      {
+        "tag": "quick share",
+        "detail": "“Quick Share” appears above the unfolded phone screen.",
+        "ms": 9144
+      }
+    ],
+    "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0": [
+      {
+        "tag": "unpriced",
+        "detail": "“Same phones. New plan.” on blue, without a price.",
+        "ms": 2884
+      },
+      {
+        "tag": "priced",
+        "detail": "Starting price of $25 per month per line for four lines.",
+        "ms": 9840
+      }
+    ],
+    "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669": [
+      {
+        "tag": "schedule",
+        "detail": "Populated weekly schedule under “This week”.",
+        "ms": 7964
+      },
+      {
+        "tag": "chat",
+        "detail": "“Still sorting shifts in the group chat?” above shift messages.",
+        "ms": 416
+      }
+    ],
+    "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5": [
+      {
+        "tag": "training",
+        "detail": "Runner facing the camera with a training caption outdoors.",
+        "ms": 1680
+      },
+      {
+        "tag": "fit",
+        "detail": "Side profile shows a blue clip on the runner’s ear.",
+        "ms": 34160
+      }
+    ],
+    "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0": [
+      {
+        "tag": "setup",
+        "detail": "Automation setup dialog with trigger controls.",
+        "ms": 3820
+      },
+      {
+        "tag": "draft",
+        "detail": "Release notes draft with a Highlights section.",
+        "ms": 11252
+      }
+    ],
+    "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378": [
+      {
+        "tag": "title",
+        "detail": "Purple title card reads “Start selling in minutes with payment links”.",
+        "ms": 21916
+      }
+    ],
+    "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df": [
+      {
+        "tag": "checkout",
+        "detail": "Example checkout screen with a payment method list.",
+        "ms": 23880
+      }
+    ],
+    "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971": [
+      {
+        "tag": "dialogue",
+        "detail": "Speaker in a green sweater, no laptop visible.",
+        "ms": 928
+      }
+    ],
+    "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367": [
+      {
+        "tag": "laptop",
+        "detail": "Presenter seated behind an open laptop.",
+        "ms": 960
+      }
+    ],
+    "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299": [
+      {
+        "tag": "rider",
+        "detail": "Train rider in yellow holding the wrapped bar.",
+        "ms": 992
+      }
+    ],
+    "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f": [
+      {
+        "tag": "wrapper",
+        "detail": "Salted Caramel Creme wrapper in front of a moving train.",
+        "ms": 600
+      }
+    ],
+    "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d": [
+      {
+        "tag": "solo",
+        "detail": "Woman alone at a kitchen counter with a white mug.",
+        "ms": 5348
+      }
+    ],
+    "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce": [
+      {
+        "tag": "meal",
+        "detail": "Family gathered around a table of food.",
+        "ms": 6692
+      }
+    ],
+    "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f": [
+      {
+        "tag": "booth",
+        "detail": "Postal Service booth sign above a presenter holding a purple gift board.",
+        "ms": 2100
+      }
+    ],
+    "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824": [
+      {
+        "tag": "graphic",
+        "detail": "“Send a free gift secretly to someone special” and “Search Cadbury Secret Santa” on purple.",
+        "ms": 300
+      }
+    ],
+    "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24": [
+      {
+        "tag": "finance",
+        "detail": "The inset guide cover says “Platform Engineering for Financial Services”.",
+        "ms": null
+      }
+    ],
+    "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc": [
+      {
+        "tag": "general",
+        "detail": "The guide cover says “API Platform Engineering” without the financial services subtitle.",
+        "ms": null
+      }
+    ],
+    "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929": [
+      {
+        "tag": "tilt",
+        "detail": "Tilted white dresser with open drawers and toys spilling out.",
+        "ms": null
+      }
+    ],
+    "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86": [
+      {
+        "tag": "safety",
+        "detail": "“Anchoring furniture keeps homes safer” above a person holding a drill.",
+        "ms": null
+      }
+    ],
+    "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705": [
+      {
+        "tag": "dark",
+        "detail": "Dark phone shown front and back against white.",
+        "ms": null
+      }
+    ],
+    "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291": [
+      {
+        "tag": "silver",
+        "detail": "Light silver phone shown front and back against white.",
+        "ms": null
+      }
+    ],
+    "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46": [
+      {
+        "tag": "shirt",
+        "detail": "Model wearing a black polo shirt on white.",
+        "ms": null
+      }
+    ],
+    "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643": [
+      {
+        "tag": "white",
+        "detail": "Light sneaker with a contrasting outlined Swoosh.",
+        "ms": null
+      }
+    ],
+    "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b": [
+      {
+        "tag": "black",
+        "detail": "Black upper, black Swoosh and black sole.",
+        "ms": null
+      }
+    ],
+    "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84": [
+      {
+        "tag": "address",
+        "detail": "Storefront with a Waluj Mahanagar address in the lower blue panel, outside the top 76% crop.",
+        "ms": null
+      }
+    ],
+    "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578": [
+      {
+        "tag": "oolong",
+        "detail": "Single cocoa-topped Da Hong Pao cup centered on a brown ground.",
+        "ms": null
+      }
+    ],
+    "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac": [
+      {
+        "tag": "matcha",
+        "detail": "Two matcha drinks side by side, one with a green topping.",
+        "ms": null
+      }
+    ],
+    "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009": [
+      {
+        "tag": "colors",
+        "detail": "Fan of several phone case colors under the Stack Leatherette heading.",
+        "ms": null
+      }
+    ],
+    "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953": [
+      {
+        "tag": "hand",
+        "detail": "A hand holds a dark-red case with the camera cutout visible.",
+        "ms": null
+      }
+    ],
+    "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d": [
+      {
+        "tag": "ownership",
+        "detail": "“See spend by team, project or key where available.”",
+        "ms": null
+      }
+    ],
+    "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53": [
+      {
+        "tag": "provider",
+        "detail": "“Trace changes by provider and model.”",
+        "ms": null
+      }
+    ],
+    "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b": [
+      {
+        "tag": "van",
+        "detail": "White van with the generic Renault Kangoo Van title.",
+        "ms": null
+      }
+    ],
+    "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae": [
+      {
+        "tag": "electric",
+        "detail": "“Renault Kangoo E-Tech Electric” above a white van.",
+        "ms": null
+      }
+    ]
+  }
+}
